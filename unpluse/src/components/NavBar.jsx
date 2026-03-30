@@ -17,7 +17,7 @@ const NavBar = () => {
 
         <div className="flex justify-between items-center w-[25%] text-sm px-6">
           <h1 className="font-bold">Get Unplash+</h1>
-          <p className="text-gray-600 font-medium">Log in</p>
+          <p hre className="text-gray-600 font-medium">Log in</p>
           <button className="border border-gray-500 p-1.5 rounded-lg text-gray-700 font-medium shadow-2xl">
             Submit an image
           </button>
